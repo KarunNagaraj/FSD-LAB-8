@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Vehicle Sales & Service</title>
+  
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-100 min-h-screen p-6 bg-gradient-to-r from-blue-800 to-purple-400 text-gray-100">
+  <div class="max-w-4xl mx-auto">
+    <h1 class="text-3xl font-semibold mb-4 text-white drop-shadow">Vehicle Sales & Service</h1>
+
+    <section class="mb-6">
+      <form id="vehicleForm" class="grid grid-cols-2 gap-3 bg-gray-600 p-4 rounded shadow">
+        <input name="make" placeholder="Make (e.g. Hyundai)" required class="p-2 border bg-gray-700 text-gray-100 placeholder-gray-400 focus:ring-2 focus:ring-blue-400" />
+        <input name="model" placeholder="Model (e.g. i20)" required class="p-2 border bg-gray-700 text-gray-100 placeholder-gray-400 focus:ring-2 focus:ring-blue-400" />
+        <input name="year" type="number" placeholder="Year" required class="p-2 border bg-gray-700 text-gray-100 placeholder-gray-400 focus:ring-2 focus:ring-blue-400" />
+        <input name="price" type="number" placeholder="Price (INR)" required class="p-2 border bg-gray-700 text-gray-100 placeholder-gray-400 focus:ring-2 focus:ring-blue-400" />
+        <input name="service_due_km" type="number" placeholder="Service due (km)" class="p-2 border bg-gray-700 text-gray-100 placeholder-gray-400 focus:ring-2 focus:ring-blue-400" />
+        <div class="flex items-center gap-3">
+          <label class="flex items-center gap-2 text-gray-200"><input type="checkbox" name="is_sold" class="accent-blue-400" /> Sold</label>
+          <button type="submit" class="ml-auto bg-blue-600 text-white px-4 py-2 rounded hover:bg-blue-700 transition">Add vehicle</button>
+        </div>
+      </form>
+    </section>
+
+    <section>
+      <h2 class="text-xl mb-2 text-white drop-shadow">Inventory</h2>
+      <div id="vehicles" class="space-y-3"></div>
+    </section>
+  </div>
+
+  <script src="/app.js"></script>
+</body>

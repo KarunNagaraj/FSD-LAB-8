@@ -1,0 +1,29 @@
+[
+  {
+    "id": 1,
+    "make": "Hyundai",
+    "model": "i20",
+    "year": 2021,
+    "price": 900000,
+    "service_due_km": 15000,
+    "is_sold": false
+  },
+  {
+    "id": 2,
+    "make": "KTM",
+    "model": "Duke 390",
+    "year": 2020,
+    "price": 220000,
+    "service_due_km": 5000,
+    "is_sold": false
+  },
+  {
+    "id": 3,
+    "make": "Hyundai",
+    "model": "i30",
+    "year": 2021,
+    "price": 690000,
+    "service_due_km": 200000,
+    "is_sold": false
+  }
+]
